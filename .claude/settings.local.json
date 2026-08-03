@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lsof *)",
+      "Bash(npm run *)",
+      "Bash(kill 2058 *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(sips -g pixelWidth -g pixelHeight /Users/ichiro17/.claude/image-cache/c5d5598c-a76c-4f6d-8df1-9d2a735ed04e/2.png)"
+    ]
+  }
+}
